@@ -1,0 +1,16 @@
+
+# Compiled C++ files
+*.out
+*.o
+*.a
+*.so
+*.dylib
+
+# Executables
+abstraction
+
+# macOS files
+.DS_Store
+
+# IDE files
+.vscode/
